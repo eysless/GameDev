@@ -1,38 +1,26 @@
 fileFormatVersion: 2
-guid: f374107ba66790641b6b7c9d0d9a49d3
+guid: 6112573e6823cab409954af5edabcd51
 AssetOrigin:
   serializedVersion: 1
   productId: 174788
   packageName: Medieval Warrior Pack 2
   packageVersion: 1.0
-  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Idle.png
+  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Take Hit.png
   uploadId: 380671
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 4723107735738678597
-    second: Idle_0
+      213: -7500690451134026123
+    second: Take Hit_0
   - first:
-      213: -7385789195546760866
-    second: Idle_1
+      213: -889859373511162655
+    second: Take Hit_1
   - first:
-      213: 3234629978573100161
-    second: Idle_2
+      213: -3088938797480143695
+    second: Take Hit_2
   - first:
-      213: 6373048116405451881
-    second: Idle_3
-  - first:
-      213: 7264182050183361747
-    second: Idle_4
-  - first:
-      213: -2834552850196481573
-    second: Idle_5
-  - first:
-      213: 3278449094680734212
-    second: Idle_6
-  - first:
-      213: 3384493420599841878
-    second: Idle_7
+      213: -9206091644520726168
+    second: Take Hit_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -169,7 +157,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Idle_0
+      name: TutorialBrute_Take Hit_0
       rect:
         serializedVersion: 2
         x: 0
@@ -177,21 +165,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 87d391cce4e39aa48837b4f8359ab493
-      internalID: 4723107735738678597
+      spriteID: 6243b7171cea04941ab0699d241f3256
+      internalID: -1765487592
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Idle_1
+      name: TutorialBrute_Take Hit_1
       rect:
         serializedVersion: 2
         x: 150
@@ -199,21 +187,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: eae44b73cb528c04db735f2854bf5dce
-      internalID: -7385789195546760866
+      spriteID: a2e1b1b795afe914c8cd66c52ce78b7d
+      internalID: 1828692181
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Idle_2
+      name: TutorialBrute_Take Hit_2
       rect:
         serializedVersion: 2
         x: 300
@@ -221,21 +209,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6dd67f5c02542184aa3714ca57d37e1f
-      internalID: 3234629978573100161
+      spriteID: 81dde209a23a18e42bcb7b8d8fceb2c1
+      internalID: 925031552
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Idle_3
+      name: TutorialBrute_Take Hit_3
       rect:
         serializedVersion: 2
         x: 450
@@ -243,103 +231,15 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b8136443af8f01543b4f57363c79a270
-      internalID: 6373048116405451881
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Idle_4
-      rect:
-        serializedVersion: 2
-        x: 600
-        y: 0
-        width: 150
-        height: 150
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 3113cadced885c440ba2ba974fdfb6ff
-      internalID: 7264182050183361747
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Idle_5
-      rect:
-        serializedVersion: 2
-        x: 750
-        y: 0
-        width: 150
-        height: 150
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 9c28539cba3b06e4b8d0e9ae863729da
-      internalID: -2834552850196481573
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Idle_6
-      rect:
-        serializedVersion: 2
-        x: 900
-        y: 0
-        width: 150
-        height: 150
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 88315bbf6647bca409475609aaca5317
-      internalID: 3278449094680734212
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Idle_7
-      rect:
-        serializedVersion: 2
-        x: 1050
-        y: 0
-        width: 150
-        height: 150
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: cf68fdd72aadd004cbd7d8e4cfaf99ee
-      internalID: 3384493420599841878
+      spriteID: 60cee9acf6e38c24e800fb951aa6a586
+      internalID: 1305963622
       vertices: []
       indices: 
       edges: []
@@ -356,16 +256,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":150.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Idle_0: 4723107735738678597
-      Idle_1: -7385789195546760866
-      Idle_2: 3234629978573100161
-      Idle_3: 6373048116405451881
-      Idle_4: 7264182050183361747
-      Idle_5: -2834552850196481573
-      Idle_6: 3278449094680734212
-      Idle_7: 3384493420599841878
+      TutorialBrute_Take Hit_0: -1765487592
+      TutorialBrute_Take Hit_1: 1828692181
+      TutorialBrute_Take Hit_2: 925031552
+      TutorialBrute_Take Hit_3: 1305963622
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

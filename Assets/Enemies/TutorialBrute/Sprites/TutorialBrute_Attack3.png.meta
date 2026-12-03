@@ -1,26 +1,26 @@
 fileFormatVersion: 2
-guid: 6112573e6823cab409954af5edabcd51
+guid: 062ff2c41cc5dea498b9a742356c0c25
 AssetOrigin:
   serializedVersion: 1
   productId: 174788
   packageName: Medieval Warrior Pack 2
   packageVersion: 1.0
-  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Take Hit.png
+  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Attack3.png
   uploadId: 380671
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -7500690451134026123
-    second: Take Hit_0
+      213: -3236675104909177313
+    second: Attack3_0
   - first:
-      213: -889859373511162655
-    second: Take Hit_1
+      213: -6048392498854522608
+    second: Attack3_1
   - first:
-      213: -3088938797480143695
-    second: Take Hit_2
+      213: 4769638531270534136
+    second: Attack3_2
   - first:
-      213: -9206091644520726168
-    second: Take Hit_3
+      213: -4825729793490337222
+    second: Attack3_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -157,7 +157,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Take Hit_0
+      name: TutorialBrute_Attack3_0
       rect:
         serializedVersion: 2
         x: 0
@@ -165,21 +165,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f91be8670c282464e939c1d0f966c147
-      internalID: -7500690451134026123
+      spriteID: ea7b1f4e589912941947a4ce7f33e50d
+      internalID: 2071833625
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Take Hit_1
+      name: TutorialBrute_Attack3_1
       rect:
         serializedVersion: 2
         x: 150
@@ -187,21 +187,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6e95a0dd6e3367c49ae0cc4108ffc4b8
-      internalID: -889859373511162655
+      spriteID: 355c3352d83a7614489441e82168904b
+      internalID: 1582976748
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Take Hit_2
+      name: TutorialBrute_Attack3_2
       rect:
         serializedVersion: 2
         x: 300
@@ -209,21 +209,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dc6ebc6a05dd2b24eb54bc5831010f3f
-      internalID: -3088938797480143695
+      spriteID: cd03d19914f86924692a4a8ff55c125a
+      internalID: -1287885108
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Take Hit_3
+      name: TutorialBrute_Attack3_3
       rect:
         serializedVersion: 2
         x: 450
@@ -231,15 +231,15 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0bd55dfd4dff0b54ba1b0bcee0ddc1ce
-      internalID: -9206091644520726168
+      spriteID: 8e7d31327fdb69540a1dcb038bbc0272
+      internalID: -1871305265
       vertices: []
       indices: 
       edges: []
@@ -256,12 +256,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":150.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Take Hit_0: -7500690451134026123
-      Take Hit_1: -889859373511162655
-      Take Hit_2: -3088938797480143695
-      Take Hit_3: -9206091644520726168
+      TutorialBrute_Attack3_0: 2071833625
+      TutorialBrute_Attack3_1: 1582976748
+      TutorialBrute_Attack3_2: -1287885108
+      TutorialBrute_Attack3_3: -1871305265
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

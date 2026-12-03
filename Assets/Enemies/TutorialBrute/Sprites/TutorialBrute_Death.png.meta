@@ -1,26 +1,32 @@
 fileFormatVersion: 2
-guid: 3503a79f1b9d59f4a8af006cb749f681
+guid: c63d7b876b691564c9f996964d39de0d
 AssetOrigin:
   serializedVersion: 1
   productId: 174788
   packageName: Medieval Warrior Pack 2
   packageVersion: 1.0
-  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Take Hit - white silhouette.png
+  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Death.png
   uploadId: 380671
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8008791250619013794
-    second: Take Hit - white silhouette_0
+      213: 6991849013916550155
+    second: Death_0
   - first:
-      213: 3891156215361153934
-    second: Take Hit - white silhouette_1
+      213: -276728812324164698
+    second: Death_1
   - first:
-      213: -7146689698409757683
-    second: Take Hit - white silhouette_2
+      213: 3156895337291164288
+    second: Death_2
   - first:
-      213: 8523606802079886837
-    second: Take Hit - white silhouette_3
+      213: 1400002288684528572
+    second: Death_3
+  - first:
+      213: -1891625820773287384
+    second: Death_4
+  - first:
+      213: -5789737788129074030
+    second: Death_5
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -157,7 +163,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Take Hit - white silhouette_0
+      name: TutorialBrute_Death_0
       rect:
         serializedVersion: 2
         x: 0
@@ -165,21 +171,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 64eaef3e16820e14b82b7bb4417bb787
-      internalID: -8008791250619013794
+      spriteID: 8cc6a96aee88d34498af4f18516c8675
+      internalID: -2086903218
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Take Hit - white silhouette_1
+      name: TutorialBrute_Death_1
       rect:
         serializedVersion: 2
         x: 150
@@ -187,21 +193,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 310eed264223bac45b6ccd1349b4bac4
-      internalID: 3891156215361153934
+      spriteID: 197c3f2c2f3b22b49b074b4c65607623
+      internalID: -608203324
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Take Hit - white silhouette_2
+      name: TutorialBrute_Death_2
       rect:
         serializedVersion: 2
         x: 300
@@ -209,21 +215,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5924b840987660348b49fce771d7b737
-      internalID: -7146689698409757683
+      spriteID: 5a71ceaedb3d5cf408411715e90f1a8c
+      internalID: 1297698722
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Take Hit - white silhouette_3
+      name: TutorialBrute_Death_3
       rect:
         serializedVersion: 2
         x: 450
@@ -231,15 +237,59 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5f5092561824b4e44aacbcf706e700fd
-      internalID: 8523606802079886837
+      spriteID: a5721cbe88550c54fb5cfa64bc304ca3
+      internalID: 1433846338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TutorialBrute_Death_4
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d57d37a673679a4bb0d4bfb5cfe8035
+      internalID: 603069268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TutorialBrute_Death_5
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0c08e418e964e7143b2e267d47a68efa
+      internalID: -1202915067
       vertices: []
       indices: 
       edges: []
@@ -256,12 +306,16 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":150.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Take Hit - white silhouette_0: -8008791250619013794
-      Take Hit - white silhouette_1: 3891156215361153934
-      Take Hit - white silhouette_2: -7146689698409757683
-      Take Hit - white silhouette_3: 8523606802079886837
+      TutorialBrute_Death_0: -2086903218
+      TutorialBrute_Death_1: -608203324
+      TutorialBrute_Death_2: 1297698722
+      TutorialBrute_Death_3: 1433846338
+      TutorialBrute_Death_4: 603069268
+      TutorialBrute_Death_5: -1202915067
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

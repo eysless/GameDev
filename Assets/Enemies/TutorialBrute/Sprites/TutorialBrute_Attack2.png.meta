@@ -1,32 +1,26 @@
 fileFormatVersion: 2
-guid: c63d7b876b691564c9f996964d39de0d
+guid: c0fa2008dfcbee24389f92eb339a9e16
 AssetOrigin:
   serializedVersion: 1
   productId: 174788
   packageName: Medieval Warrior Pack 2
   packageVersion: 1.0
-  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Death.png
+  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Attack2.png
   uploadId: 380671
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 6991849013916550155
-    second: Death_0
+      213: 7441861488978599509
+    second: Attack2_0
   - first:
-      213: -276728812324164698
-    second: Death_1
+      213: 8288915215451595207
+    second: Attack2_1
   - first:
-      213: 3156895337291164288
-    second: Death_2
+      213: 4668938655123782945
+    second: Attack2_2
   - first:
-      213: 1400002288684528572
-    second: Death_3
-  - first:
-      213: -1891625820773287384
-    second: Death_4
-  - first:
-      213: -5789737788129074030
-    second: Death_5
+      213: 5683539909772271658
+    second: Attack2_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -163,7 +157,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Death_0
+      name: TutorialBrute_Attack2_0
       rect:
         serializedVersion: 2
         x: 0
@@ -171,21 +165,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: eec012c29f4f73c4cb090dc05c57daa0
-      internalID: 6991849013916550155
+      spriteID: f6d7bf99aaef9fe4ab8a0d2300ec6c48
+      internalID: -2056188413
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Death_1
+      name: TutorialBrute_Attack2_1
       rect:
         serializedVersion: 2
         x: 150
@@ -193,21 +187,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: dee50a3a54c4ba645bf1c26d5f271af7
-      internalID: -276728812324164698
+      spriteID: 64d7d75d6e77aa84f85e35876c5fdacb
+      internalID: 567631709
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Death_2
+      name: TutorialBrute_Attack2_2
       rect:
         serializedVersion: 2
         x: 300
@@ -215,21 +209,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bc02c88c822cc9b42ad16910f0c618cb
-      internalID: 3156895337291164288
+      spriteID: a9a8a321653f97c48b23ed48c2092fd7
+      internalID: 149049264
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Death_3
+      name: TutorialBrute_Attack2_3
       rect:
         serializedVersion: 2
         x: 450
@@ -237,59 +231,15 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f99fb9d84a92e0f489a4602d62da96e4
-      internalID: 1400002288684528572
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Death_4
-      rect:
-        serializedVersion: 2
-        x: 600
-        y: 0
-        width: 150
-        height: 150
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: e92b7f7ae5d15e54e92bb6479a5a4245
-      internalID: -1891625820773287384
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: Death_5
-      rect:
-        serializedVersion: 2
-        x: 750
-        y: 0
-        width: 150
-        height: 150
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b4c5b58cb06601c499f4b902aab7f762
-      internalID: -5789737788129074030
+      spriteID: 6fc5014c6506cb649a54b2dabe33eef5
+      internalID: 1350337606
       vertices: []
       indices: 
       edges: []
@@ -306,14 +256,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":150.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Death_0: 6991849013916550155
-      Death_1: -276728812324164698
-      Death_2: 3156895337291164288
-      Death_3: 1400002288684528572
-      Death_4: -1891625820773287384
-      Death_5: -5789737788129074030
+      TutorialBrute_Attack2_0: -2056188413
+      TutorialBrute_Attack2_1: 567631709
+      TutorialBrute_Attack2_2: 149049264
+      TutorialBrute_Attack2_3: 1350337606
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

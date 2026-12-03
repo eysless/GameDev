@@ -1,26 +1,38 @@
 fileFormatVersion: 2
-guid: 9f9b0c049210516428b912b1918e92c2
+guid: ab19dd0d026e09941ae566a54eb4d897
 AssetOrigin:
   serializedVersion: 1
   productId: 174788
   packageName: Medieval Warrior Pack 2
   packageVersion: 1.0
-  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Attack4.png
+  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Run.png
   uploadId: 380671
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 8030687220924268811
-    second: Attack4_0
+      213: 4944230376442633554
+    second: Run_0
   - first:
-      213: -7561128698911238420
-    second: Attack4_1
+      213: -2274363484027164459
+    second: Run_1
   - first:
-      213: -7947747227298428932
-    second: Attack4_2
+      213: 8284087734974297348
+    second: Run_2
   - first:
-      213: -2361355628664476400
-    second: Attack4_3
+      213: 5304202850863732263
+    second: Run_3
+  - first:
+      213: 2833043080597125133
+    second: Run_4
+  - first:
+      213: -2217414122262695004
+    second: Run_5
+  - first:
+      213: -4440497016933152808
+    second: Run_6
+  - first:
+      213: 8676454946275842879
+    second: Run_7
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -157,7 +169,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Attack4_0
+      name: TutorialBrute_Run_0
       rect:
         serializedVersion: 2
         x: 0
@@ -165,21 +177,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: be5843e6f96595a4fbb5f5d2b15abd8e
-      internalID: 8030687220924268811
+      spriteID: 07945e190a5f33d4091ca75a28efe0cb
+      internalID: -559184958
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack4_1
+      name: TutorialBrute_Run_1
       rect:
         serializedVersion: 2
         x: 150
@@ -187,21 +199,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d3a0c8a1c62a9d746a5e7844a65d1e23
-      internalID: -7561128698911238420
+      spriteID: ac0353b0047b8f24dae19510dc29b182
+      internalID: 619828230
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack4_2
+      name: TutorialBrute_Run_2
       rect:
         serializedVersion: 2
         x: 300
@@ -209,21 +221,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: d028ee20a71825f4ab7b306a325b67aa
-      internalID: -7947747227298428932
+      spriteID: 0acc6edf7b3ac3e4eb036830f225c6fb
+      internalID: 1052916286
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Attack4_3
+      name: TutorialBrute_Run_3
       rect:
         serializedVersion: 2
         x: 450
@@ -231,15 +243,103 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: bb724416b8096764ea4d40028eedf45b
-      internalID: -2361355628664476400
+      spriteID: 3af9eab2a259ee1428104052845e1436
+      internalID: 1397503047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TutorialBrute_Run_4
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 0
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49d45fccb276fce479f0f439df4eb407
+      internalID: -1984148071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TutorialBrute_Run_5
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 0
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5540a6f7ab8a8bb43bb4347a547cb4da
+      internalID: 753640169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TutorialBrute_Run_6
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 0
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e7fec1ddc5197c4c9e2542cf4a29afd
+      internalID: -1423533794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TutorialBrute_Run_7
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 0
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1be42da1d934e9f45a6aa94db52ff9b6
+      internalID: 2138259418
       vertices: []
       indices: 
       edges: []
@@ -256,12 +356,18 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":8.0,"y":1.0},"gridSpriteSize":{"x":150.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Attack4_0: 8030687220924268811
-      Attack4_1: -7561128698911238420
-      Attack4_2: -7947747227298428932
-      Attack4_3: -2361355628664476400
+      TutorialBrute_Run_0: -559184958
+      TutorialBrute_Run_1: 619828230
+      TutorialBrute_Run_2: 1052916286
+      TutorialBrute_Run_3: 1397503047
+      TutorialBrute_Run_4: -1984148071
+      TutorialBrute_Run_5: 753640169
+      TutorialBrute_Run_6: -1423533794
+      TutorialBrute_Run_7: 2138259418
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

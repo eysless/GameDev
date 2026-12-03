@@ -1,20 +1,26 @@
 fileFormatVersion: 2
-guid: f1a66757792209c4fb24688e642132df
+guid: 97fdda38d05da6c498e4e7591cf6fb96
 AssetOrigin:
   serializedVersion: 1
   productId: 174788
   packageName: Medieval Warrior Pack 2
   packageVersion: 1.0
-  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Jump.png
+  assetPath: Assets/Medieval Warrior Pack 2/Sprites/Attack1.png
   uploadId: 380671
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 7460046300004610927
-    second: Jump_0
+      213: 6934013284892070054
+    second: Attack1_0
   - first:
-      213: 7034338576483803127
-    second: Jump_1
+      213: -7957278214813060823
+    second: Attack1_1
+  - first:
+      213: 1409549213185883415
+    second: Attack1_2
+  - first:
+      213: 4976274401295337057
+    second: Attack1_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -151,7 +157,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Jump_0
+      name: TutorialBrute_Attack1_0
       rect:
         serializedVersion: 2
         x: 0
@@ -159,21 +165,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 0c43451d4464b554e8be0b7cc3654f02
-      internalID: 7460046300004610927
+      spriteID: 58325e18947e71d4ba9d6e147171864c
+      internalID: 958588528
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Jump_1
+      name: TutorialBrute_Attack1_1
       rect:
         serializedVersion: 2
         x: 150
@@ -181,15 +187,59 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 35d8535dc40b9ab46aca3910f109614a
-      internalID: 7034338576483803127
+      spriteID: 0b76d8547ab52054aaf2ee888b62e910
+      internalID: -1260605579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TutorialBrute_Attack1_2
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 0
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a33cecb67993a56429465ea72771e054
+      internalID: 1755785061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TutorialBrute_Attack1_3
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 0
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6825b6ef94940604187617e7e8cf8ae6
+      internalID: -639091556
       vertices: []
       indices: 
       edges: []
@@ -206,10 +256,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":150.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Jump_0: 7460046300004610927
-      Jump_1: 7034338576483803127
+      TutorialBrute_Attack1_0: 958588528
+      TutorialBrute_Attack1_1: -1260605579
+      TutorialBrute_Attack1_2: 1755785061
+      TutorialBrute_Attack1_3: -639091556
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

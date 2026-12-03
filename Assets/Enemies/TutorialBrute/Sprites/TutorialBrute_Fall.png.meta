@@ -151,7 +151,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Fall_0
+      name: TutorialBrute_Fall_0
       rect:
         serializedVersion: 2
         x: 0
@@ -159,21 +159,21 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 5a86fb4a114dd4a40a1f07eedaf5136d
-      internalID: -5966621866309598838
+      spriteID: 05cbf9bbab289df418f2e67d3724f4f1
+      internalID: 11363892
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Fall_1
+      name: TutorialBrute_Fall_1
       rect:
         serializedVersion: 2
         x: 150
@@ -181,15 +181,15 @@ TextureImporter:
         width: 150
         height: 150
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 2303fd9a6e4340c459659fed985a821e
-      internalID: -2069157278089061004
+      spriteID: 17a11fb415a1e344b946cf53e5d35ed2
+      internalID: 641785189
       vertices: []
       indices: 
       edges: []
@@ -206,10 +206,12 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":1.0},"gridSpriteSize":{"x":150.0,"y":150.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      Fall_0: -5966621866309598838
-      Fall_1: -2069157278089061004
+      TutorialBrute_Fall_0: 11363892
+      TutorialBrute_Fall_1: 641785189
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
