@@ -1,15 +1,8 @@
 fileFormatVersion: 2
-guid: e58542e6cdcad974284618515fe0cf15
+guid: 9d78754e72ac44a4a8171515062b89d6
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 7400000
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 165188
-  packageName: Hero Knight - Pixel Art
-  packageVersion: 1.2
-  assetPath: Assets/Hero Knight - Pixel Art/Animations/HeroKnight_Run.anim
-  uploadId: 447637
