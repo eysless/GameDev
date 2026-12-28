@@ -7520,7 +7520,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_337
+      name: 1
       rect:
         serializedVersion: 2
         x: 192
@@ -7542,7 +7542,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_338
+      name: 2
       rect:
         serializedVersion: 2
         x: 224
@@ -7564,7 +7564,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_339
+      name: 3
       rect:
         serializedVersion: 2
         x: 240
@@ -7586,7 +7586,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_340
+      name: 4
       rect:
         serializedVersion: 2
         x: 272
@@ -7608,7 +7608,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_341
+      name: 5
       rect:
         serializedVersion: 2
         x: 304
@@ -7630,7 +7630,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_342
+      name: 6
       rect:
         serializedVersion: 2
         x: 336
@@ -7652,7 +7652,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_343
+      name: 7
       rect:
         serializedVersion: 2
         x: 352
@@ -7674,7 +7674,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_344
+      name: 8
       rect:
         serializedVersion: 2
         x: 384
@@ -7696,7 +7696,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_345
+      name: 9
       rect:
         serializedVersion: 2
         x: 400
@@ -7718,7 +7718,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_346
+      name: 10
       rect:
         serializedVersion: 2
         x: 432
@@ -7740,7 +7740,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_347
+      name: 11
       rect:
         serializedVersion: 2
         x: 448
@@ -7762,7 +7762,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_348
+      name: 12
       rect:
         serializedVersion: 2
         x: 480
@@ -7872,7 +7872,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_353
+      name: 1.5
       rect:
         serializedVersion: 2
         x: 192
@@ -7894,7 +7894,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_354
+      name: 2.5
       rect:
         serializedVersion: 2
         x: 224
@@ -7916,7 +7916,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_355
+      name: 3.5
       rect:
         serializedVersion: 2
         x: 240
@@ -7938,7 +7938,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_356
+      name: 4.5
       rect:
         serializedVersion: 2
         x: 272
@@ -7960,11 +7960,11 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_357
+      name: 5.5
       rect:
         serializedVersion: 2
-        x: 304
-        y: 624
+        x: 303
+        y: 625
         width: 16
         height: 16
       alignment: 0
@@ -7982,7 +7982,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_358
+      name: 6.5
       rect:
         serializedVersion: 2
         x: 336
@@ -8004,7 +8004,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_359
+      name: 7.5
       rect:
         serializedVersion: 2
         x: 352
@@ -8026,7 +8026,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_360
+      name: 8.5
       rect:
         serializedVersion: 2
         x: 384
@@ -8048,7 +8048,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_361
+      name: 9.5
       rect:
         serializedVersion: 2
         x: 400
@@ -8070,7 +8070,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_362
+      name: 10.5
       rect:
         serializedVersion: 2
         x: 432
@@ -8092,7 +8092,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_363
+      name: 11.5
       rect:
         serializedVersion: 2
         x: 448
@@ -8114,7 +8114,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: mainlev_build_364
+      name: 12.5
       rect:
         serializedVersion: 2
         x: 480
@@ -20031,6 +20031,30 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
+      1: 1046871076
+      1.5: -1848566208
+      10: 1440248833
+      10.5: 228001528
+      11: -86351701
+      11.5: 1319083683
+      12: 1994053847
+      12.5: -524608422
+      2: 1262926653
+      2.5: -480845687
+      3: 1307287453
+      3.5: -457101192
+      4: -609968476
+      4.5: 783537219
+      5: -72902336
+      5.5: 1436658488
+      6: 1694013390
+      6.5: -259296461
+      7: -69386462
+      7.5: -1039134121
+      8: 1122813888
+      8.5: 1463253296
+      9: 912928706
+      9.5: -996464986
       mainlev_build_0: -1202765316
       mainlev_build_1: -555048364
       mainlev_build_10: -1192126764
@@ -20296,37 +20320,13 @@ TextureImporter:
       mainlev_build_334: 427577660
       mainlev_build_335: 1282839448
       mainlev_build_336: -1040487623
-      mainlev_build_337: 1046871076
-      mainlev_build_338: 1262926653
-      mainlev_build_339: 1307287453
       mainlev_build_34: 1311979349
-      mainlev_build_340: -609968476
-      mainlev_build_341: -72902336
-      mainlev_build_342: 1694013390
-      mainlev_build_343: -69386462
-      mainlev_build_344: 1122813888
-      mainlev_build_345: 912928706
-      mainlev_build_346: 1440248833
-      mainlev_build_347: -86351701
-      mainlev_build_348: 1994053847
       mainlev_build_349: 503102394
       mainlev_build_35: 1465349050
       mainlev_build_350: 1953929744
       mainlev_build_351: -1571058142
       mainlev_build_352: 596669538
-      mainlev_build_353: -1848566208
-      mainlev_build_354: -480845687
-      mainlev_build_355: -457101192
-      mainlev_build_356: 783537219
-      mainlev_build_357: 1436658488
-      mainlev_build_358: -259296461
-      mainlev_build_359: -1039134121
       mainlev_build_36: 384753241
-      mainlev_build_360: 1463253296
-      mainlev_build_361: -996464986
-      mainlev_build_362: 228001528
-      mainlev_build_363: 1319083683
-      mainlev_build_364: -524608422
       mainlev_build_365: 199305244
       mainlev_build_366: 1065899790
       mainlev_build_367: 1922815642
